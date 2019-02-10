@@ -1,4 +1,4 @@
-# PO Fundamentals
+## Product Owner Fundamentals
 
 [Course objectives](../Course-objectives)  
 [Agenda](../Agenda)  
