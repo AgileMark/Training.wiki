@@ -1,9 +1,9 @@
 ### PO Fundamentals
 
-[Course objectives](../Course-objectives)  
-[Agenda](../Agenda)  
-[Great product ownership](../Great-product-ownership)  
-[Product owner behaviours](../Product-owner-behaviours)  
+[Course objectives](Course-objectives)  
+[Agenda](Agenda)  
+[Great product ownership](Great-product-ownership)  
+[Product owner behaviours](Product-owner-behaviours)  
 [Effective product owners](../Effective-product-owners)    
 [What does a team need from a Product Owner?](../What-does-a-team-need-from-a-Product-Owner%3F)  
 [Product Ownership in a nutshell](../Product-Ownership-in-a-nutshell)    
