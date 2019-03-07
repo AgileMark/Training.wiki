@@ -102,26 +102,33 @@ Length = 20’ – (3’ twice) 2 times + 8’ debrief
 
 # Leadership session #2 - notes
 
-Introduction : 
-Slides 2-3-4 : 
+## Introduction 
+## Slides 2-3-4 
 Welcome
+
 Reminder the context of this course
+
 Remind the rule (confidentiality, benevolence, participation)
+
 Quick reminder of the previous session
-Objectives of this session 2
+
+### Objectives of this session 2
 Is there any timing constraints ?
+
 Energizer (feeling, dixit, tree)
 
 “Faire prevue d insolence” = “Be Brave”
 
-Slide 7 :
+## Slide 7
 Do the exercise by pair and reverse
+
 Strictly follow the sequence
-Questions : 
+
+### Questions 
 -	How did you live that exercise ? What else ?
 -	Did you learn something about yourself ?
 -	What was interesting ? What surprise you ?
-Debrief : 
+### Debrief 
 -	This type of question allow to step back, with higher perspective
 -	It is not natural
 -	We have to look ar our objectives on a concrete way
@@ -132,19 +139,21 @@ Debrief :
 -	We are looking for concrete and visibles details
 -	It is here and right now only
 
-Slide 8 : 
-Introduction of the concept : Approach solution focus, developed in the 1980s in US, come from psychanalyst
-We make a statetement that we will get better result if we focus on the solution and not the issue neither the rootcauses of it. What will be the state of the people if the problem doesn t exist
-Starting out : 
+## Slide 8 
+Introduction of the concept : Approach solution focus, developed in the 1980s in US, come from psychoanalyst
+
+We make a statement that we will get better result if we focus on the solution and not the issue neither the root causes of it. What will be the state of the people if the problem doesn't exist
+
+### Starting out 
 -	What is the direction ?
 -	What are our hopes regarding the discussion ?
-Where do you want to go ? :
+### Where do you want to go ? 
 -	What will be the situation if the issue doesn t exist ?
-Idea of scale : 
+### Idea of scale 
 -	This is relative and personal, we position ourself on the scale (1 far from the objective, 10 we reached the target)
 -	What did we do to be already there ?
 -	What did we learn ? What are we proud of ?
-Moving forward : 
+### Moving forward 
 -	If we move forward +1 on the scale, what will be different ?
 What s better ? :
 -	We have an assumption that something has improved
