@@ -18,20 +18,20 @@
 ### Questions to ask for the debrief :
   * How did you live that exercise ?
   * How did you feel the fact that people talk about your qualities ?
-  * Did you discover something about yourself than you didn t know ?
+  * Did you discover something about yourself than you didn't know ?
   * Have you been surprised ?
 ### Debrief 
   * With very simple question, we learn a lot
-  * Listen to positive things about ourself make us feel uncomfortable
-  * By focusing on positive thingsm we give trust and motivate
+  * Listen to positive things about yourself that make you feel uncomfortable
+  * By focusing on positive things we give trust and motivate
   * We look at what is here not what is missing
   * It is a first connection with the attendees and also with the content of this course
 ## Slide 8 
 Write 2 challenges that you would like to set for yourself with this training
 
 ## Slide 10
-Introduce the video : End of 1990s. Story of a nuclear submarine captain. He worked 6 months on a new submarine and his boss came to tell him to he had a new assignement. This submarine has to be operational in the next 6 months (where a submarine need 1 year to be learned)
-At the end this submarine went from the worsed scored to the the best one
+Introduce the video : End of 1990s. Story of a nuclear submarine captain. He worked 6 months on a new submarine and his boss came to tell him to he had a new assignment. This submarine has to be operational in the next 6 months (where a submarine need 1 year to be learned)
+At the end, this submarine went from having the worst score to having the best
 After watching the video
 ### Questions 
 -	What did you think about the video ?
@@ -39,11 +39,11 @@ After watching the video
 -	Do you think it could be applied within ITEC ?
 -	Do you have any idea how you could apply it ?
 ### Debrief : 
--	It is all a question of empowerement
+-	It is all a question of empowerment
 -	Theory is simple, implementation is more difficult
 -	Vocabulary change
--	Impact of vocabulary and way to interact : ask for permission vs have the ntent to
--	Trust help decenteralised decision
+-	Impact of vocabulary and way to interact : ask for permission vs have the intent to
+-	Trust helps to  decentralise decisions
 -	Give trust and set the policies
 -	Skills and clarity regarding objectives
 -	Good questioning
@@ -59,9 +59,9 @@ After watching the video
 -	We can feel listened without any verbal discussion
 -	We show that we listen through hear nodding, eye contact, smile, posture
 -	We actually really listen
--	We are used to speak not listen but that way we injecti our point of view and we drive the other one on another road
+-	We are used to speaking, not listening, but that injects our point of view and that drives the other person in the conversation down a different road than where would have gone otherwise
 -	But by listening we collect a lot of information
--	Remaing silent is unusual but very powerful
+-	Remaining silent is unusual but very powerful
 
 ## Slide 13
 ### Questions : 
@@ -88,7 +88,7 @@ Length = 20’ – (3’ twice) 2 times + 8’ debrief
 -	How did you live the “why” vs “how” (for both partner) ?
 -	What are we looking for behind “why” ? and “how” ?
 ### Debrief 
-* “Why” : looking for rootcause, aggressive, ambiguous, lead to justication, bad meaning
+* “Why” : looking for root cause, aggressive, ambiguous, lead to justification, bad meaning
 * “How” : looking for details, understand. Not natural. Make people think. 
 * Be conscious about the vocabulary impact
 * Switch from authoritarian to collaborative
@@ -96,33 +96,26 @@ Length = 20’ – (3’ twice) 2 times + 8’ debrief
 ## Slide 16 (optional)
 
 ## Slide 17 
--	What is your take aways
--	What do you want to experiment for next time ? (2 weeks from now)
--	Share all of these with the group ifyou wish to
+-	What are your takeaways?
+-	What experiment do you want to do for next time ? (2 weeks from now)
+-	Share all of these with the group if you wish to
 
 # Leadership session #2 - notes
 
-## Introduction 
-## Slides 2-3-4 
-Welcome
-
-Reminder the context of this course
-
-Remind the rule (confidentiality, benevolence, participation)
-
-Quick reminder of the previous session
+## Introduction (Slides 2-3-4) 
+* Welcome
+* Reminder the context of this course
+* Remind the rule (confidentiality, benevolence, participation)
+* Quick reminder of the previous session
 
 ### Objectives of this session 2
-Is there any timing constraints ?
-
-Energizer (feeling, dixit, tree)
-
-“Faire prevue d insolence” = “Be Brave”
+* Are there any timing constraints?
+* Energiser (feeling, dixit, tree)
+* “Faire prevue d insolence” = “Be Brave”
 
 ## Slide 7
-Do the exercise by pair and reverse
-
-Strictly follow the sequence
+* Do the exercise by pair and reverse
+* Strictly follow the sequence
 
 ### Questions 
 -	How did you live that exercise ? What else ?
@@ -131,16 +124,16 @@ Strictly follow the sequence
 ### Debrief 
 -	This type of question allow to step back, with higher perspective
 -	It is not natural
--	We have to look ar our objectives on a concrete way
+-	We have to look at our objectives on a concrete way
 -	Only with positive orientation
--	We are not looking for analysis neither t understand the why
+-	We are not analysing or trying to understand why
 -	We focus on the person and its ecosystem
 -	Only interactions and feelings  matter
--	We are looking for concrete and visibles details
+-	We are looking for concrete and visible details
 -	It is here and right now only
 
 ## Slide 8 
-Introduction of the concept : Approach solution focus, developed in the 1980s in US, come from psychoanalyst
+Concept introduction: Approach solution focus, developed in the 1980s in US and comes from the field of psychoanalysis
 
 We make a statement that we will get better result if we focus on the solution and not the issue neither the root causes of it. What will be the state of the people if the problem doesn't exist
 
@@ -148,84 +141,88 @@ We make a statement that we will get better result if we focus on the solution a
 -	What is the direction ?
 -	What are our hopes regarding the discussion ?
 ### Where do you want to go ? 
--	What will be the situation if the issue doesn t exist ?
+-	What will be the situation if the issue doesn't exist ?
 ### Idea of scale 
--	This is relative and personal, we position ourself on the scale (1 far from the objective, 10 we reached the target)
+-	This is relative and personal, we position ourselves on the scale (1 far from the objective, 10 we reached the target)
 -	What did we do to be already there ?
 -	What did we learn ? What are we proud of ?
 ### Moving forward 
 -	If we move forward +1 on the scale, what will be different ?
-What s better ? :
+What's better ? 
 -	We have an assumption that something has improved
 
-Slide 10 : 
-Starting out : we need a direction like with a compass.
-It is userful to target the conversation. To be aligned on the need. Check as well that the person would like to do something about the situation
-Listen, welcome, reformulate
+## Slide 10 : 
+* Starting out : we need a direction like with a compass.
+* It is useful to target the conversation. To be aligned on the need. Check as well that the person would like to do something about the situation
+* Listen, welcome, reformulate
 
-Slide 12 : choose 2 attendees and read it like a roleplay
+## Slide 12 : choose 2 attendees and read it like a role play
 
-Slide 13 : 
-The employee come to his manager to complain about something
-It is important that it is a real topic not a fantaisy one
-Use the questions on the slide 10
-Question :
+## Slide 13 
+* The employee come to his manager to complain about something
+* It is important that it is a real topic not a fantasy one
+* Use the questions on the slide 10
+## Question 
 -	What did you observe ?
-Debrief :
+## Debrief 
 -	Not natural
--	Becareful to not describe the result
+-	Be careful to not describe the result
 -	Be a guide to help the person to see clearer
--	Becareful to not ask “what could I do to help you ? “
+-	Be careful to not ask “what could I do to help you ? “
 -	Clarify what we speak about, who is impacted, for who ?
--	Delay advices, develop possibilities for the person
+-	Delay advice, develop possibilities for the person
 
-Slide 14 :
-Typical questioning
-Make the preferred future tangible, concrete
-Go and find all the details
-Focus on senses. Feel deeply. Live the experience as it is real
-What will we see different ? better ? 
-In which way will it modify interactions ?
-Being like an investigator, dig in for details / clues for the person and the people around him/her
-Remove abstractions
+## Slide 14 
+* Typical questioning
+* Make the preferred future tangible, concrete
+* Go and find all the details
+* Focus on senses. Feel deeply. Live the experience as it is real
+* What will we see different ? better ? 
+* In which way will it modify interactions ?
+* Being like an investigator, dig in for details / clues for the person and the people around him/her
+* Remove abstractions
 
-Slide 16 : 
-What will remain from this interaction ?
-What is here instead ?
+## Slide 16 
+* What will remain from this interaction ?
+* What is here instead ?
 
 As a manager you have 2 options : 
 -	Provide solutions
 -	Develop the team (followers or leaders)
+
 You have to look for a balance
+
 Concrete and positive details. Nothing absent, it has to be tangible (numbers)
+
 No closed questions
+
 What will the other see ?
 
-Slide 18 : 
-The scale question
-Think about a topic important for yourself but not too big
-Find a big space to do it
-Ask somebody to share the experience
+## Slide 18 
+* The scale question
+* Think about a topic important for yourself but not too big
+* Find a big space to do it
+* Ask somebody to share the experience
 
-Slide 19 : 
-Typical questions
-Becareful being between 3 and 5 doesn t mean 4. Sometimes we are at 3 sometimes at 5.
-We have to look for detils explaining the diffenreces between both situations
+## Slide 19 
+* Typical questions
+* Be careful being between 3 and 5 doesn't mean 4. Sometimes we are at 3 sometimes at 5.
+* We have to look for details explaining the differences between both situations
 
-Slide 22 : 
-Possibilities and first steps
-Becareful no need to finger point the action but rather theexpected result
-Advice is not forbidden. But we have to be conscious that if we would like to develop autonomy it is not recommended to say to people how to do
-Question : How did you live the exercise ?
-We are not looking to identify each step of the ladder, only the next one. Then the situation will change again
-Give trust, confidence
-Don t projectour own fears
+## Slide 22 
+* Possibilities and first steps
+* Be careful no need to finger point the action but rather the expected result
+* Advice is not forbidden. But we have to be conscious that if we would like to develop autonomy it is not recommended to say to people how to do
+* Question : How did you live the exercise ?
+* We are not looking to identify each step of the ladder, only the next one. Then the situation will change again
+* Give trust, confidence
+* Don t project our own fears
 
 Thanks attendees for their participation to this session and inform them about the next session date
 
 # Leadership session #3 - notes
 
-Intoduction :
+Introduction 
 Reconnecting
 Agenda
 Reminder of rules
