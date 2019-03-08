@@ -233,12 +233,12 @@ Any timing constraints ?
 
 Video about miscommunication : do the subtitle in english
 
-Slide 5 : 
+## Slide 5 : 
 Binome or group exercise
 What did you learn since last session ?
 Group debrief
 
-Slide 27 : Biases
+## Slide 27 : Biases
 Exercise #1 12-13-14 and ABC
 Distribute to each attendee either a 121314 or a ABC
 Ask them to not show the others
@@ -258,7 +258,7 @@ Ask attendees to write their answers on a post its, collect it and share it
 It is an anchor biase
 This technic is used in negociation
 
-Slide 31 : 
+## Slide 31 : 
 Debiases :
 -	Break
 -	Unstabilizing questions
@@ -266,7 +266,7 @@ Debiases :
 -	Wht else
 For each biases, find concrete illustrations
 
-Slide 37 : Emotional intelligency
+## Slide 37 : Emotional intelligency
 Theory
 Launch a defi
 Divide the group in 2 and ask them to come up with the more words possible describing emotions
@@ -277,7 +277,7 @@ Daniel Goleman said that it is important de take our emotions into account and e
 Very link to non violent communication
 Linked with the energizer : with which emotion they are coming
 
-Slide 42 : Fixed/Growth mindset 
+## Slide 42 : Fixed/Growth mindset 
 Video Carole Sweck “Power of yet” – ass the link to the leadership project in Jive
 Footnote : debrief
 The more spread is the fixed one due to environment and educational purposes
@@ -285,10 +285,10 @@ Switch from I am not capable of doing to I don t know this yet
 We are not putting ourself in the right conditions to succed
 We have to encourage ourselves through continuous improvement, encouragement
 
-Slide 46 : Sentences in appendix
+## Slide 46 : Sentences in appendix
 Find the blank sentences for growth mindset
 
-Slide 44 : 
+## Slide 44 : 
 In duet or small group, identify the key concepts learned during this session
 What will you do differently after this session ? 
 
@@ -297,7 +297,8 @@ What will you do differently after this session ?
 Welcome + intro
 Energizer : ask them their meteo, today state of mindand write it on a post it
 Explain the objectives for this session
-Slide 6 : Reconnexion – what s best since the beginning of the course ?
+
+## Slide 6 : Reconnexion – what s best since the beginning of the course ?
 Everyone think about it and we do a round table
 We can still deep dive more by asking : 
 -	What did you learn by doing this ?
@@ -305,7 +306,8 @@ We can still deep dive more by asking :
 -	What this allow you to do ?
 -	What s better ?
 -	What are the baby steps we made since last session ?
-Slide 7 : Motivation levers : 
+
+## Slide 7 : Motivation levers : 
 Video (20’) + Discussion (10’) + Exercise (10’)
 Watch the video of Dan Pink 
 Ask attendees to write what amaze them in the video
@@ -330,20 +332,24 @@ PROVIDING DIRECTION, GENERATE INTEREST
 As a leader, how do you do to link your collaborators aspirations and the tasks they perform ?
 What else ?
 How do you do concretely ?
-Slide 10 : Tom Sawyer method
+
+## Slide 10 : Tom Sawyer method
 Introduction : Tom Sawyer has been asked to paint a wall and he was not willing to do it because he prefer to play with his friend
 He got the idea to perform his task with passion and enthousiam. Then his friends ask to help him and finally he got the others to do works for him
 What did he do : he make the task unique and special. Then his friends were motivated to do it. We have to find interest in what we do. Then we change the way people see the tasks, less painful
-Slide 11 : optional
+
+## Slide 11 : optional
 Exercise (sheet 2 of print J4 to print and distribute), in your day to day job, what are you doing best ?
 4’ twice + no debrief
 In binome, do an interview of your partner, write the answers and give him the sheet at the end. Reverse
-Slide 13 : optional
+
+## Slide 13 : optional
 
 Break
 
 Work on enthousiam – 15’-20’
-Slide 15 : do the exercise in binome (5’ twice)
+
+## Slide 15 : do the exercise in binome (5’ twice)
 Passion, center of interest, something that trigger pleasure and that you like to do, non professional and that you cantranspose to your work
 
 Debrief : ask if some attendees would like to share
@@ -352,7 +358,8 @@ When we can transpose our passions in our job it helps to engage, motivate, trig
 WORKING TOGETHER / SHARING
 
 Golden network – 10’
-Slide 18 : explain what is golden network (for further details, look at the explanation footpage)
+
+## Slide 18 : explain what is golden network (for further details, look at the explanation footpage)
 Concept is for each collaborator to leverage on other people skills / talent to train themselves
 Golden network : it is not necessary to be an expert to be a mentor. We have some knowledge to share whatever the level. Even a new joiner have something to share. We can leverage on each other to progress. It is not only professional topic
 Behind golden network, we favour the lateral thinking to push innovation
@@ -401,29 +408,29 @@ What do you want to experiment in next days ?
 
 # Leadership session #5 - notes
 
-Welcome + intro + goal of the session
-Energizer
+## Welcome + intro + goal of the session
+* Energizer
 
-Slide 9 :
-Theory 20’ – model of Mark McKergow
-Practice : 40’
+## Slide 9 :
+* Theory 20’ – model of Mark McKergow
+* Practice : 40’
 
-Slide 15 : 
-Put the matrix on the table and then play
-15’ – with a past situation
-15’ – with a future situation
-10’ – debrief
+## Slide 15 : 
+* Put the matrix on the table and then play
+* 15’ – with a past situation
+* 15’ – with a future situation
+* 10’ – debrief
 
-Slide 17 :
-From directif (bottom) to delegative (top)
+## Slide 17 :
+* From directif (bottom) to Delegative (top)
 
-Slide 18 : 
-1st part : 10’
-2nd and 3rd part : 20’
-Debrief : 10’
+## Slide 18 : 
+* 1st part : 10’
+* 2nd and 3rd part : 20’
+* Debrief : 10’
 
-Slide 20 : 
-Stick cards of poker planning on a flipchart
-Do the exercise
+## Slide 20 : 
+* Stick cards of poker planning on a flipchart
+* Do the exercise
 
-Slide 23 : take away + next steps + need of coaching
+## Slide 23 : take away + next steps + need of coaching
