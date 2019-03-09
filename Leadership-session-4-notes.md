@@ -4,7 +4,9 @@
 
 ## Slide 6 : 
 > Reconnect – what's been the best part of the course for you so far? 
-> or
+
+> **or?**
+
 > what's changed for the better as a result of commencing this course?
 
 
@@ -26,22 +28,22 @@ We can still deep dive more by asking :
 * what did you learn ?
 
 ### Debrief 
--	Extrinsic (external, not linked to you) motivation (carrot and stick) : doesn't work in most cases and doesn't last
--	Left brain : processes and methods
--	Right brain : creation and innovation
--	Money doesn't have any effect on performance and motivation
--	Intrinsic motivation : autonomy, mastery and purpose
-  * Autonomy : desire to lead our own life, be free for means usage
-  * Mastery : be better in a skill that we like
-  * Relevancy / Purpose : willing to do it because we understand why, it speaks to us
+-	**Extrinsic (external, not linked to you) motivation (carrot and stick)** : doesn't work in most cases and doesn't last
+- **Left brain** : processes and methods
+- **Right brain** : creation and innovation
+- Money doesn't have any effect on performance and motivation
+- **Intrinsic motivation** : autonomy, mastery and purpose
+  - **Autonomy **: desire to lead our own life, be free for means usage
+  - **Mastery** : be better in a skill that we like
+  - **Relevancy / Purpose** : willing to do it because we understand why, it speaks to us
 
 Exercise on motivational levers regarding Agile@Scale
 
-Print sheet `?  J4  ?` (1st page). Distribute and do it individually. Debrief with everyone on big flip chart with 3 columns
+Print sheet A4 (1st page). Distribute and do it individually. Debrief with everyone on big flip chart with 3 columns
 Examples of expected answers : 
--	Autonomy : collaborators are leaders of their tasks, more freedom, team commitment, co-localization
--	Mastery : team commitment, chapter, guild, develop skills
--	Purpose : business value model, business vision, split into stories, proximity IT-business, poker planning
+-	**Autonomy **: collaborators are leaders of their tasks, more freedom, team commitment, co-localization
+-	**Mastery **: team commitment, chapter, guild, develop skills
+-	**Purpose **: business value model, business vision, split into stories, proximity IT-business, poker planning
 
 Moving motivators to be done individually out of the course (appendix)
 * PROVIDING DIRECTION, GENERATE INTEREST
@@ -55,14 +57,14 @@ Moving motivators to be done individually out of the course (appendix)
 * What did he do : he make the task unique and special. Then his friends were motivated to do it. We have to find interest in what we do. Then we change the way people see the tasks, less painful
 
 ## Slide 11 : optional
-Exercise (sheet 2 of print `? J4 ?` to print and distribute), in your day to day job, what are you doing best ?
+Exercise (sheet 2 of print A4 to print and distribute), in your day to day job, what are you doing best ?
 * 4’ twice + no debrief
 * In pairs, do an interview of your partner, write the answers and give him the sheet at the end. 
 * Reverse
 
 ## Slide 13 : optional
 
-Break
+## Break
 
 Work on enthusiasm – 15’-20’
 
@@ -120,10 +122,10 @@ Somebody arrive with a new idea. The very first time, only positive feedbacks ar
 
 Process : 
 
-1. 1st step : list innovative ideas that you may have and deep dive on one
-1. 2nd step : share this idea with one colleague who should only share positive feedback about it and encourage you
-1. 3rd step : Deep dive the idea
-1. 4th step : Share this idea with your colleagues and receive positive feedback and criticism
+1. **List innovative ideas that you may have and deep dive on one**
+1. **Share this idea with one colleague who should only share positive feedback about it and encourage you**
+1. **Deep dive the idea**
+1. **Share this idea with your colleagues and receive positive feedback and criticism**
 
 ### Exercise : do a perfection game on this session of the course
 Ask each attendee to write on post its (5’) : 
