@@ -71,8 +71,10 @@ Work on enthusiasm – 15’-20’
 ## Slide 15 : do the exercise in pairs (5’ twice)
 Passion, center of interest, something that trigger pleasure and that you like to do, non professional and that you can transpose to your work
 
-* Debrief : ask if some attendees would like to share
-* When we can transpose our passions in our job it helps to engage, motivate, trigger willingness and energy, a feeling of self accomplishment. Leverage on personal enthusiasm to create motivation and commitment
+### Debrief : 
+* ask if some attendees would like to share
+
+When we can transpose our passions in our job it helps to engage, motivate, trigger willingness and energy, a feeling of self accomplishment. Leverage on personal enthusiasm to create motivation and commitment
 
 ### WORKING TOGETHER / SHARING
 
@@ -133,7 +135,7 @@ Ask each attendee to write on post its (5’) :
 -	What did you appreciate about the idea ?
 -	What will you improve to increase the value of the idea ?
 
-Debrief (10’)
+### Debrief (10’)
 
 What link do you make with previous sessions? : develop possibilities, only positive things
 
